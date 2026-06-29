@@ -200,7 +200,7 @@ To where it bent in the undergrowth;`,
   return (
     <div className="min-h-screen relative overflow-hidden">
       {/* Animated Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-indigo-900 via-purple-900 to-pink-900">
+      <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-950 to-teal-950">
         <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
         {particles.map((particle) => (
           <div
@@ -222,11 +222,11 @@ To where it bent in the undergrowth;`,
         {/* Header */}
         <div className="text-center mb-12">
           <div className="flex justify-center items-center mb-6">
-            <div className="p-4 rounded-full bg-gradient-to-r from-violet-500 to-pink-500 shadow-2xl">
+            <div className="p-4 rounded-full bg-gradient-to-r from-teal-500 to-emerald-500 shadow-2xl">
               <Brain className="w-12 h-12 text-white" />
             </div>
           </div>
-          <h1 className="text-6xl font-bold bg-gradient-to-r from-violet-300 via-pink-300 to-indigo-300 bg-clip-text text-transparent mb-4">
+          <h1 className="text-6xl font-bold bg-gradient-to-r from-teal-300 via-emerald-300 to-sky-300 bg-clip-text text-transparent mb-4">
             Poetry & Prose Classifier
           </h1>
           <p className="text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
@@ -241,7 +241,7 @@ To where it bent in the undergrowth;`,
             <div className="space-y-6">
               <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 shadow-2xl border border-white/20">
                 <h2 className="text-2xl font-bold text-white mb-4 flex items-center">
-                  <Feather className="w-6 h-6 mr-3 text-violet-400" />
+                  <Feather className="w-6 h-6 mr-3 text-teal-400" />
                   Enter Your Text
                 </h2>
                 
@@ -249,20 +249,20 @@ To where it bent in the undergrowth;`,
                   value={text}
                   onChange={(e) => setText(e.target.value)}
                   placeholder="Paste your text here to analyze whether it's poetry or prose..."
-                  className="w-full h-64 bg-black/20 border border-white/20 rounded-xl p-4 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent resize-none backdrop-blur-sm"
+                  className="w-full h-64 bg-black/20 border border-white/20 rounded-xl p-4 text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent resize-none backdrop-blur-sm"
                   style={{ fontFamily: 'Georgia, serif' }}
                 />
                 
                 <div className="flex flex-wrap gap-3 mt-4">
                   <button
                     onClick={() => setText(exampleTexts.poetry)}
-                    className="px-4 py-2 bg-violet-600/50 hover:bg-violet-600/70 rounded-lg text-white text-sm transition-all duration-200 border border-violet-500/50"
+                    className="px-4 py-2 bg-teal-600/50 hover:bg-teal-600/70 rounded-lg text-white text-sm transition-all duration-200 border border-teal-500/50"
                   >
                     Try Poetry Example
                   </button>
                   <button
                     onClick={() => setText(exampleTexts.prose)}
-                    className="px-4 py-2 bg-pink-600/50 hover:bg-pink-600/70 rounded-lg text-white text-sm transition-all duration-200 border border-pink-500/50"
+                    className="px-4 py-2 bg-emerald-600/50 hover:bg-emerald-600/70 rounded-lg text-white text-sm transition-all duration-200 border border-emerald-500/50"
                   >
                     Try Prose Example
                   </button>
@@ -271,7 +271,7 @@ To where it bent in the undergrowth;`,
                 <button
                   onClick={handleAnalyze}
                   disabled={!text.trim() || isAnalyzing}
-                  className="w-full mt-6 py-4 bg-gradient-to-r from-violet-600 to-pink-600 hover:from-violet-700 hover:to-pink-700 disabled:opacity-50 disabled:cursor-not-allowed rounded-xl text-white font-semibold text-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
+                  className="w-full mt-6 py-4 bg-gradient-to-r from-teal-600 to-emerald-600 hover:from-teal-700 hover:to-emerald-700 disabled:opacity-50 disabled:cursor-not-allowed rounded-xl text-white font-semibold text-lg transition-all duration-200 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
                 >
                   {isAnalyzing ? (
                     <div className="flex items-center justify-center">
@@ -296,9 +296,9 @@ To where it bent in the undergrowth;`,
                   <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 shadow-2xl border border-white/20">
                     <h3 className="text-2xl font-bold text-white mb-4 flex items-center">
                       {result.type === 'poetry' ? (
-                        <Feather className="w-6 h-6 mr-3 text-violet-400" />
+                        <Feather className="w-6 h-6 mr-3 text-teal-400" />
                       ) : (
-                        <BookOpen className="w-6 h-6 mr-3 text-pink-400" />
+                        <BookOpen className="w-6 h-6 mr-3 text-emerald-400" />
                       )}
                       Classification Result
                     </h3>
@@ -306,8 +306,8 @@ To where it bent in the undergrowth;`,
                     <div className="text-center mb-6">
                       <div className={`inline-flex items-center px-6 py-3 rounded-full text-xl font-bold ${
                         result.type === 'poetry' 
-                          ? 'bg-gradient-to-r from-violet-500 to-purple-500' 
-                          : 'bg-gradient-to-r from-pink-500 to-rose-500'
+                          ? 'bg-gradient-to-r from-teal-500 to-cyan-500' 
+                          : 'bg-gradient-to-r from-emerald-500 to-blue-500'
                       }`}>
                         {result.type === 'poetry' ? (
                           <Feather className="w-6 h-6 mr-2" />
@@ -323,8 +323,8 @@ To where it bent in the undergrowth;`,
                           <div 
                             className={`h-3 rounded-full transition-all duration-1000 ${
                               result.type === 'poetry' 
-                                ? 'bg-gradient-to-r from-violet-500 to-purple-500' 
-                                : 'bg-gradient-to-r from-pink-500 to-rose-500'
+                                ? 'bg-gradient-to-r from-teal-500 to-cyan-500' 
+                                : 'bg-gradient-to-r from-emerald-500 to-blue-500'
                             }`}
                             style={{ width: `${result.confidence * 100}%` }}
                           />
@@ -339,14 +339,14 @@ To where it bent in the undergrowth;`,
                   {/* Analysis Details */}
                   <div className="bg-white/10 backdrop-blur-lg rounded-2xl p-6 shadow-2xl border border-white/20">
                     <h3 className="text-2xl font-bold text-white mb-4 flex items-center">
-                      <TrendingUp className="w-6 h-6 mr-3 text-indigo-400" />
+                      <TrendingUp className="w-6 h-6 mr-3 text-teal-400" />
                       Analysis Details
                     </h3>
                     
                     <div className="space-y-4">
                       {result.analysis.map((item, index) => (
                         <div key={index} className="flex items-start space-x-3">
-                          <div className="flex-shrink-0 w-2 h-2 bg-gradient-to-r from-violet-400 to-pink-400 rounded-full mt-2"></div>
+                          <div className="flex-shrink-0 w-2 h-2 bg-gradient-to-r from-teal-400 to-emerald-400 rounded-full mt-2"></div>
                           <span className="text-gray-300">{item}</span>
                         </div>
                       ))}
@@ -362,15 +362,15 @@ To where it bent in the undergrowth;`,
                     
                     <div className="grid grid-cols-2 gap-4">
                       <div className="text-center p-3 bg-black/20 rounded-lg">
-                        <div className="text-2xl font-bold text-violet-400">{result.features.lineBreaks}</div>
+                        <div className="text-2xl font-bold text-teal-400">{result.features.lineBreaks}</div>
                         <div className="text-sm text-gray-400">Line Breaks</div>
                       </div>
                       <div className="text-center p-3 bg-black/20 rounded-lg">
-                        <div className="text-2xl font-bold text-pink-400">{result.features.avgLineLength.toFixed(0)}</div>
+                        <div className="text-2xl font-bold text-emerald-400">{result.features.avgLineLength.toFixed(0)}</div>
                         <div className="text-sm text-gray-400">Avg Line Length</div>
                       </div>
                       <div className="text-center p-3 bg-black/20 rounded-lg">
-                        <div className="text-2xl font-bold text-indigo-400">{(result.features.rhymeScore * 100).toFixed(0)}%</div>
+                        <div className="text-2xl font-bold text-teal-400">{(result.features.rhymeScore * 100).toFixed(0)}%</div>
                         <div className="text-sm text-gray-400">Rhyme Score</div>
                       </div>
                       <div className="text-center p-3 bg-black/20 rounded-lg">

@@ -23,7 +23,7 @@ const ProsePage: React.FC = () => {
       id: 1,
       title: "Dhaqanka Soomaaliyeed iyo Casriga Maanta",
       author: "Dr. Maxamed Cabdi Gahayr",
-      date: "2024-01-15",
+      date: "2026-01-15",
       excerpt: "Dhaqanka Soomaaliyeed waa mid qani ah oo leh taariikh dheer. Wuxuu ka kooban yahay caadooyin, dhaqammo, iyo hab-nololeed gaar ah...",
       content: `Dhaqanka Soomaaliyeed waa mid qani ah oo leh taariikh dheer. Wuxuu ka kooban yahay caadooyin, dhaqammo, iyo hab-nololeed gaar ah oo ka duwan kuwa dadyowga kale ee dunida.
 
@@ -43,7 +43,7 @@ Waxaa muhiim ah in aan ilaalino dhaqankeenna asalka ah, laakiin sidoo kale in aa
       id: 2,
       title: "Taariikhda Magaalada Muqdisho",
       author: "Cabdiraxmaan Maxamed Nuur",
-      date: "2024-01-10",
+      date: "2026-01-10",
       excerpt: "Muqdisho, caasimadda Soomaaliya, waa magaalo leh taariikh aad u qoto dheer. Waxay ahayd xarun muhiim ah oo ganacsiga Badda Cas...",
       content: `Muqdisho, caasimadda Soomaaliya, waa magaalo leh taariikh aad u qoto dheer. Waxay ahayd xarun muhiim ah oo ganacsiga Badda Cas iyo Gacanka Cadmeed.
 
@@ -65,7 +65,7 @@ Dhismayaasha qadiimiga ah ee Muqdisho, sida Masjidka Fakhr ad-Din iyo qalcadaha 
       id: 3,
       title: "Horumarinta Waxbarashada Soomaaliya",
       author: "Maryan Axmed Cali",
-      date: "2024-01-05",
+      date: "2026-01-05",
       excerpt: "Waxbarashaddu waa furaha horumarinta kasta. Soomaaliya waxay u baahan tahay nidaam waxbarasho oo casri ah oo ku habboon...",
       content: `Waxbarashaddu waa furaha horumarinta kasta. Soomaaliya waxay u baahan tahay nidaam waxbarasho oo casri ah oo ku habboon baahiyaha wakhtiga maanta.
 
@@ -94,7 +94,7 @@ Mustaqbalka waxbarashada Soomaaliya wuxuu ku xiran yahay dadaalka aan wada galay
       id: 4,
       title: "Dhaqaalaha Soomaaliya iyo Fursadaha Maalgashiga",
       author: "Eng. Faarax Maxamed Xasan",
-      date: "2023-12-28",
+      date: "2025-12-28",
       excerpt: "Soomaaliya waxay leedahay fursado badan oo maalgashi ah oo aan weli la isticmaalin. Dalka wuxuu leeyahay khayraado dabiici ah...",
       content: `Soomaaliya waxay leedahay fursado badan oo maalgashi ah oo aan weli la isticmaalin. Dalka wuxuu leeyahay khayraado dabiici ah, xeeb dheer, iyo dad shaqaale ah.
 
@@ -135,7 +135,7 @@ Mustaqbalka dhaqaalaha Soomaaliya waa mid rajo leh haddii la sameeyo tallaabooyi
 
   if (selectedArticle) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 pt-16">
+      <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 pt-16">
         <div className="max-w-4xl mx-auto px-4 py-8">
           <button
             onClick={() => setSelectedArticle(null)}
@@ -201,16 +201,16 @@ Mustaqbalka dhaqaalaha Soomaaliya waa mid rajo leh haddii la sameeyo tallaabooyi
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 pt-16">
+    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 pt-16">
       <div className="max-w-7xl mx-auto px-4 py-8">
         {/* Header */}
         <div className="text-center mb-12">
           <div className="flex justify-center items-center mb-6">
-            <div className="p-4 rounded-full bg-gradient-to-r from-blue-500 to-indigo-600 shadow-2xl">
+            <div className="p-4 rounded-full bg-gradient-to-r from-blue-500 to-teal-600 shadow-2xl">
               <BookOpen className="w-12 h-12 text-white" />
             </div>
           </div>
-          <h1 className="text-5xl md:text-6xl font-bold bg-gradient-to-r from-blue-300 via-indigo-300 to-purple-300 bg-clip-text text-transparent mb-4">
+          <h1 className="text-5xl md:text-6xl font-bold bg-gradient-to-r from-blue-300 via-sky-300 to-cyan-300 bg-clip-text text-transparent mb-4">
             Sheeko Soomaali
           </h1>
           <p className="text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">
@@ -226,7 +226,7 @@ Mustaqbalka dhaqaalaha Soomaaliya waa mid rajo leh haddii la sameeyo tallaabooyi
               onClick={() => setSelectedCategory(category.id)}
               className={`px-6 py-3 rounded-xl font-medium transition-all duration-300 ${
                 selectedCategory === category.id
-                  ? 'bg-gradient-to-r from-blue-500 to-indigo-600 text-white shadow-lg'
+                  ? 'bg-gradient-to-r from-blue-500 to-teal-600 text-white shadow-lg'
                   : 'bg-white/10 hover:bg-white/20 text-gray-300 hover:text-white backdrop-blur-sm border border-white/20'
               }`}
             >
@@ -244,7 +244,7 @@ Mustaqbalka dhaqaalaha Soomaaliya waa mid rajo leh haddii la sameeyo tallaabooyi
               onClick={() => setSelectedArticle(article)}
             >
               <div className="mb-4">
-                <span className="inline-block px-3 py-1 bg-gradient-to-r from-blue-500/20 to-indigo-500/20 rounded-full text-blue-300 text-sm font-medium border border-blue-500/30">
+                <span className="inline-block px-3 py-1 bg-gradient-to-r from-blue-500/20 to-teal-500/20 rounded-full text-blue-300 text-sm font-medium border border-blue-500/30">
                   {categories.find(c => c.id === article.category)?.name}
                 </span>
               </div>

@@ -162,12 +162,12 @@ const PoetryPage: React.FC = () => {
   ];
 
   const categories = [
-    { id: 'midnimo', name: 'Midnimo', color: 'from-blue-500 to-indigo-600' },
-    { id: 'jacayl', name: 'Jacayl', color: 'from-pink-500 to-rose-600' },
+    { id: 'midnimo', name: 'Midnimo', color: 'from-blue-500 to-teal-600' },
+    { id: 'jacayl', name: 'Jacayl', color: 'from-emerald-500 to-blue-600' },
     { id: 'dardaaran', name: 'Dardaaran', color: 'from-orange-500 to-red-600' },
     { id: 'qoys', name: 'Qoys', color: 'from-green-500 to-emerald-600' },
     { id: 'barwaaqo', name: 'Barwaaqo', color: 'from-yellow-500 to-orange-600' },
-    { id: 'nabadda', name: 'Nabadda', color: 'from-purple-500 to-violet-600' }
+    { id: 'nabadda', name: 'Nabadda', color: 'from-cyan-500 to-teal-600' }
   ];
 
   const filteredPoems = selectedPoet === 'all' 
@@ -191,7 +191,7 @@ const PoetryPage: React.FC = () => {
 
   if (selectedPoem) {
     return (
-      <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 pt-16">
+      <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 pt-16">
         <div className="max-w-4xl mx-auto px-4 py-8">
           <button
             onClick={() => setSelectedPoem(null)}
@@ -212,9 +212,9 @@ const PoetryPage: React.FC = () => {
                 {selectedPoem.title}
               </h1>
               
-              <div className="bg-gradient-to-r from-violet-500/20 to-pink-500/20 rounded-xl p-6 mb-6 border border-violet-500/30">
+              <div className="bg-gradient-to-r from-teal-500/20 to-emerald-500/20 rounded-xl p-6 mb-6 border border-teal-500/30">
                 <div className="flex items-start space-x-4">
-                  <div className="p-3 rounded-full bg-gradient-to-r from-violet-500 to-pink-500">
+                  <div className="p-3 rounded-full bg-gradient-to-r from-teal-500 to-emerald-500">
                     <User className="w-6 h-6 text-white" />
                   </div>
                   <div>
@@ -249,7 +249,7 @@ const PoetryPage: React.FC = () => {
                 <h2 className="text-2xl font-bold text-white">Gabayga</h2>
                 <button
                   onClick={() => setIsPlaying(!isPlaying)}
-                  className="flex items-center space-x-2 px-4 py-2 bg-gradient-to-r from-violet-600 to-pink-600 hover:from-violet-700 hover:to-pink-700 rounded-lg text-white transition-all duration-200"
+                  className="flex items-center space-x-2 px-4 py-2 bg-gradient-to-r from-teal-600 to-emerald-600 hover:from-teal-700 hover:to-emerald-700 rounded-lg text-white transition-all duration-200"
                 >
                   {isPlaying ? <Pause className="w-4 h-4" /> : <Play className="w-4 h-4" />}
                   <span>{isPlaying ? 'Joogso' : 'Dhegayso'}</span>
@@ -292,16 +292,16 @@ const PoetryPage: React.FC = () => {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 pt-16">
+    <div className="min-h-screen bg-gradient-to-br from-slate-900 via-slate-950 to-slate-900 pt-16">
       <div className="max-w-7xl mx-auto px-4 py-8">
         {/* Header */}
         <div className="text-center mb-12">
           <div className="flex justify-center items-center mb-6">
-            <div className="p-4 rounded-full bg-gradient-to-r from-violet-500 to-pink-500 shadow-2xl">
+            <div className="p-4 rounded-full bg-gradient-to-r from-teal-500 to-emerald-500 shadow-2xl">
               <Feather className="w-12 h-12 text-white" />
             </div>
           </div>
-          <h1 className="text-5xl md:text-6xl font-bold bg-gradient-to-r from-violet-300 via-pink-300 to-indigo-300 bg-clip-text text-transparent mb-4">
+          <h1 className="text-5xl md:text-6xl font-bold bg-gradient-to-r from-teal-300 via-emerald-300 to-sky-300 bg-clip-text text-transparent mb-4">
             Gabay Soomaali
           </h1>
           <p className="text-xxl text-gray-300 max-w-2xl mx-auto leading-relaxed">
@@ -317,7 +317,7 @@ const PoetryPage: React.FC = () => {
               onClick={() => setSelectedPoet(poet.id)}
               className={`px-6 py-3 rounded-xl font-medium transition-all duration-300 ${
                 selectedPoet === poet.id
-                  ? 'bg-gradient-to-r from-violet-500 to-pink-500 text-white shadow-lg'
+                  ? 'bg-gradient-to-r from-teal-500 to-emerald-500 text-white shadow-lg'
                   : 'bg-white/10 hover:bg-white/20 text-gray-300 hover:text-white backdrop-blur-sm border border-white/20'
               }`}
             >
@@ -340,7 +340,7 @@ const PoetryPage: React.FC = () => {
                 </span>
               </div>
               
-              <h3 className="text-xl font-bold text-white mb-3 group-hover:text-violet-300 transition-colors">
+              <h3 className="text-xl font-bold text-white mb-3 group-hover:text-teal-300 transition-colors">
                 {poem.title}
               </h3>
               

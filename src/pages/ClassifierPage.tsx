@@ -21,8 +21,8 @@ const ClassifierPage: React.FC = () => {
     name: 'SomBERTa Classifier',
     description: 'Advanced BERT model specialized for Somali language',
     icon: Shield,
-    gradient: 'from-pink-500 via-rose-500 to-red-500',
-    color: 'pink'
+    gradient: 'from-teal-500 via-cyan-500 to-sky-500',
+    color: 'emerald'
   };
 
   useEffect(() => {
@@ -179,27 +179,27 @@ const ClassifierPage: React.FC = () => {
           {/* Gradients */}
           <defs>
             <linearGradient id="poetryGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#8b5cf6" />
-              <stop offset="50%" stopColor="#a855f7" />
-              <stop offset="100%" stopColor="#d946ef" />
+              <stop offset="0%" stopColor="#14b8a6" />
+              <stop offset="50%" stopColor="#0d9488" />
+              <stop offset="100%" stopColor="#0ea5e9" />
             </linearGradient>
             <linearGradient id="proseGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-              <stop offset="0%" stopColor="#ec4899" />
-              <stop offset="50%" stopColor="#f43f5e" />
-              <stop offset="100%" stopColor="#ef4444" />
+              <stop offset="0%" stopColor="#10b981" />
+              <stop offset="50%" stopColor="#059669" />
+              <stop offset="100%" stopColor="#0284c7" />
             </linearGradient>
           </defs>
         </svg>
         
         {/* Center content */}
         <div className="absolute inset-0 flex flex-col items-center justify-center">
-          <div className={`text-4xl font-bold font-serif ${isPoetry ? 'text-violet-300' : 'text-pink-300'} animate-pulse`}>
+          <div className={`text-4xl font-bold font-serif ${isPoetry ? 'text-teal-300' : 'text-emerald-300'} animate-pulse`}>
             {confidence.toFixed(1)}%
           </div>
           <div className="text-white font-medium text-lg mt-2 font-serif">
             {isPoetry ? 'Poetry' : 'Prose'}
           </div>
-          <div className={`text-sm ${isPoetry ? 'text-violet-200' : 'text-pink-200'} mt-1 font-light`}>
+          <div className={`text-sm ${isPoetry ? 'text-teal-200' : 'text-emerald-200'} mt-1 font-light`}>
             {result.processingTime.toFixed(3)}s
           </div>
         </div>
@@ -210,16 +210,16 @@ const ClassifierPage: React.FC = () => {
   return (
     <div className="min-h-screen relative overflow-hidden pt-16">
       {/* Enhanced Background */}
-      <div className="absolute inset-0 bg-gradient-to-br from-purple-900 via-pink-900 to-rose-900">
+      <div className="absolute inset-0 bg-gradient-to-br from-slate-950 via-teal-950 to-cyan-950">
         <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
         {/* Floating Orbs */}
-        <div className="absolute top-32 left-16 w-80 h-80 bg-gradient-to-r from-violet-500/20 to-purple-500/20 rounded-full blur-3xl animate-pulse"></div>
-        <div className="absolute top-64 right-24 w-96 h-96 bg-gradient-to-r from-fuchsia-500/15 to-pink-500/15 rounded-full blur-3xl animate-pulse delay-1000"></div>
-        <div className="absolute bottom-32 left-1/4 w-72 h-72 bg-gradient-to-r from-pink-500/25 to-rose-500/25 rounded-full blur-3xl animate-pulse delay-2000"></div>
+        <div className="absolute top-32 left-16 w-80 h-80 bg-gradient-to-r from-teal-500/20 to-cyan-500/20 rounded-full blur-3xl animate-pulse"></div>
+        <div className="absolute top-64 right-24 w-96 h-96 bg-gradient-to-r from-sky-500/15 to-emerald-500/15 rounded-full blur-3xl animate-pulse delay-1000"></div>
+        <div className="absolute bottom-32 left-1/4 w-72 h-72 bg-gradient-to-r from-emerald-500/25 to-blue-500/25 rounded-full blur-3xl animate-pulse delay-2000"></div>
         {particles.map((particle) => (
           <div
             key={particle.id}
-            className="absolute rounded-full bg-gradient-to-r from-violet-400/20 to-fuchsia-400/20 animate-pulse"
+            className="absolute rounded-full bg-gradient-to-r from-teal-400/20 to-sky-400/20 animate-pulse"
             style={{
               left: `${particle.x}%`,
               top: `${particle.y}%`,
@@ -236,11 +236,11 @@ const ClassifierPage: React.FC = () => {
         {/* Header */}
         <div className="text-center mb-12">
           <div className="flex justify-center items-center mb-6">
-            <div className="p-4 rounded-full bg-gradient-to-r from-pink-500 via-rose-500 to-red-500 shadow-2xl shadow-pink-500/50 animate-pulse">
+            <div className="p-4 rounded-full bg-gradient-to-r from-teal-500 via-cyan-500 to-sky-500 shadow-2xl shadow-teal-500/50 animate-pulse">
               <Shield className="w-12 h-12 text-white animate-pulse" />
             </div>
           </div>
-          <h1 className="text-5xl md:text-6xl font-bold bg-gradient-to-r from-pink-300 via-rose-300 to-red-300 bg-clip-text text-transparent mb-4 font-serif animate-gradient-x">
+          <h1 className="text-5xl md:text-6xl font-bold bg-gradient-to-r from-teal-300 via-cyan-300 to-sky-300 bg-clip-text text-transparent mb-4 font-serif animate-gradient-x">
             SomBERTa Classifier
           </h1>
           <p className="text-xl text-gray-100 max-w-3xl mx-auto leading-relaxed font-light">
@@ -253,7 +253,7 @@ const ClassifierPage: React.FC = () => {
           <div className="grid lg:grid-cols-2 gap-8">
             {/* Input Section */}
             <div className="space-y-6">
-              <div className="bg-gradient-to-br from-white/15 to-white/5 backdrop-blur-lg rounded-2xl p-6 shadow-2xl border border-violet-400/30 hover:border-violet-400/50 transition-all duration-500">
+              <div className="bg-gradient-to-br from-white/15 to-white/5 backdrop-blur-lg rounded-2xl p-6 shadow-2xl border border-teal-400/30 hover:border-teal-400/50 transition-all duration-500">
                 <h2 className="text-2xl font-bold text-white mb-4 flex items-center font-serif">
                   <Feather className="w-6 h-6 mr-3 text-grey animate-pulse" />
                   Enter Somali Text
@@ -266,7 +266,7 @@ const ClassifierPage: React.FC = () => {
                     setError(null);
                   }}
                   placeholder="Halkan ku qor qoraalkaaga si loo kala sooco haddii uu yahay Tix iyo Tiraab..."
-                  className="w-full h-64 bg-gradient-to-br from-black/30 to-black/10 border border-violet-400/30 rounded-xl p-4 text-black placeholder-gray-500-400 focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-violet-400/60 resize-none backdrop-blur-sm transition-all duration-300 font-serif"
+                  className="w-full h-64 bg-gradient-to-br from-black/30 to-black/10 border border-teal-400/30 rounded-xl p-4 text-black placeholder-gray-500-400 focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-teal-400/60 resize-none backdrop-blur-sm transition-all duration-300 font-serif"
                 />
                 
                 {error && (
@@ -278,7 +278,7 @@ const ClassifierPage: React.FC = () => {
                 <button
                   onClick={handleAnalyze}
                   disabled={!text.trim() || isAnalyzing}
-                  className="w-full mt-6 py-4 bg-gradient-to-r from-pink-600 via-rose-600 to-red-600 hover:from-pink-700 hover:via-rose-700 hover:to-red-700 disabled:opacity-50 disabled:cursor-not-allowed rounded-xl text-white font-semibold text-lg transition-all duration-500 shadow-2xl hover:shadow-pink-500/50 transform hover:-translate-y-2 hover:scale-105 font-serif"
+                  className="w-full mt-6 py-4 bg-gradient-to-r from-teal-600 via-cyan-600 to-sky-600 hover:from-teal-700 hover:via-cyan-700 hover:to-sky-700 disabled:opacity-50 disabled:cursor-not-allowed rounded-xl text-white font-semibold text-lg transition-all duration-500 shadow-2xl hover:shadow-teal-500/50 transform hover:-translate-y-2 hover:scale-105 font-serif"
                 >
                   {isAnalyzing ? (
                     <div className="flex items-center justify-center">
@@ -315,9 +315,9 @@ const ClassifierPage: React.FC = () => {
               {result && (
                 <>
                   {/* Model Result with Pie Chart */}
-                  <div className="bg-gradient-to-br from-white/15 to-white/5 backdrop-blur-lg rounded-2xl p-8 shadow-2xl border border-violet-400/30 hover:border-violet-400/50 transition-all duration-500">
+                  <div className="bg-gradient-to-br from-white/15 to-white/5 backdrop-blur-lg rounded-2xl p-8 shadow-2xl border border-teal-400/30 hover:border-teal-400/50 transition-all duration-500">
                     <h3 className="text-2xl font-bold text-white mb-6 flex items-center justify-center font-serif">
-                      <PieChartIcon className="w-6 h-6 mr-3 text-pink-300 animate-spin" />
+                      <PieChartIcon className="w-6 h-6 mr-3 text-emerald-300 animate-spin" />
                       Classification Result
                     </h3>
                     
@@ -327,8 +327,8 @@ const ClassifierPage: React.FC = () => {
                       <div className="mt-8 text-center">
                         <div className={`inline-flex items-center px-8 py-4 rounded-2xl text-2xl font-bold font-serif shadow-2xl animate-pulse ${
                           result.type === 'poetry' 
-                            ? 'bg-gradient-to-r from-violet-500 via-purple-500 to-fuchsia-500 shadow-violet-500/50' 
-                            : 'bg-gradient-to-r from-fuchsia-500 via-pink-500 to-rose-500 shadow-pink-500/50'
+                            ? 'bg-gradient-to-r from-teal-500 via-cyan-500 to-sky-500 shadow-teal-500/50' 
+                            : 'bg-gradient-to-r from-sky-500 via-emerald-500 to-blue-500 shadow-emerald-500/50'
                         } shadow-2xl`}>
                           {result.type === 'poetry' ? (
                             <Feather className="w-8 h-8 mr-3 animate-bounce" />
@@ -342,7 +342,7 @@ const ClassifierPage: React.FC = () => {
                   </div>
 
                   {/* Model Information */}
-                  <div className="bg-gradient-to-br from-white/15 to-white/5 backdrop-blur-lg rounded-2xl p-6 shadow-2xl border border-violet-400/30 hover:border-violet-400/50 transition-all duration-500">
+                  <div className="bg-gradient-to-br from-white/15 to-white/5 backdrop-blur-lg rounded-2xl p-6 shadow-2xl border border-teal-400/30 hover:border-teal-400/50 transition-all duration-500">
                     <h3 className="text-xl font-bold text-white mb-4 font-serif">Model Information</h3>
                     <div className="space-y-3">
                       <div className="flex justify-between items-center">
@@ -353,15 +353,15 @@ const ClassifierPage: React.FC = () => {
                         <>
                           <div className="flex justify-between items-center">
                             <span className="text-gray-200 font-light">Confidence:</span>
-                            <span className="text-pink-300 font-bold font-serif animate-pulse">{(result.confidence * 100).toFixed(1)}%</span>
+                            <span className="text-emerald-300 font-bold font-serif animate-pulse">{(result.confidence * 100).toFixed(1)}%</span>
                           </div>
                           <div className="flex justify-between items-center">
                             <span className="text-gray-200 font-light">Processing Time:</span>
-                            <span className="text-pink-300 font-bold font-serif">{result.processingTime.toFixed(3)}s</span>
+                            <span className="text-emerald-300 font-bold font-serif">{result.processingTime.toFixed(3)}s</span>
                           </div>
                           <div className="flex justify-between items-center">
                             <span className="text-gray-200 font-light">Classification:</span>
-                            <span className={`font-bold font-serif ${result.type === 'poetry' ? 'text-violet-300' : 'text-pink-300'}`}>
+                            <span className={`font-bold font-serif ${result.type === 'poetry' ? 'text-teal-300' : 'text-emerald-300'}`}>
                               {result.type === 'poetry' ? 'Poetry (Tix)' : 'Prose (Tiraab)'}
                             </span>
                           </div>
@@ -379,9 +379,9 @@ const ClassifierPage: React.FC = () => {
               )}
               
               {!result && !isAnalyzing && (
-                <div className="bg-gradient-to-br from-white/15 to-white/5 backdrop-blur-lg rounded-2xl p-8 shadow-2xl border border-violet-400/30 text-center group hover:border-violet-400/50 transition-all duration-500">
+                <div className="bg-gradient-to-br from-white/15 to-white/5 backdrop-blur-lg rounded-2xl p-8 shadow-2xl border border-teal-400/30 text-center group hover:border-teal-400/50 transition-all duration-500">
                   <div className="text-6xl mb-4 animate-bounce "></div>
-                  <h3 className="text-2xl font-bold text- mb-2 font-serif group-hover:text-pink-200 transition-colors duration-300">Ready to Analyze</h3>
+                  <h3 className="text-2xl font-bold text- mb-2 font-serif group-hover:text-emerald-200 transition-colors duration-300">Ready to Analyze</h3>
                   <p className="text-gray-200 font-light">
                     Enter Somali text to classify with SomBERTa model
                   </p>

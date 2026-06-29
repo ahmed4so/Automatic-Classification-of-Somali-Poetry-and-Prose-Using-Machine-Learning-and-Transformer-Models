@@ -3,6 +3,8 @@ export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
+      // App theme: deep slate/teal/cyan ocean palette
+      // primary: teal | secondary: cyan/sky | accent: emerald/blue
       fontFamily: {
         'serif': ['Georgia', 'Times New Roman', 'serif'],
         'sans': ['Inter', 'system-ui', 'sans-serif'],

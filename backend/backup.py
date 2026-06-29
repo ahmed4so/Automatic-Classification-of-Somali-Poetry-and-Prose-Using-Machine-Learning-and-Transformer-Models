@@ -108,7 +108,7 @@ def load_somberta():
     """Load SomBERTa model"""
     global somberta_model, somberta_tokenizer
     try:
-        model_path = r"C:\Users\zakim\OneDrive\Desktop\ALL MODELS\LLMs models\poetry_prose_somberta_model"
+        model_path = r"C:\Users\Ahmed\Documents\GRADS2026\NLP PROJECT\project\poetry_prose_somberta_model\poetry_prose_somberta_model"
         somberta_model = AutoModelForSequenceClassification.from_pretrained(model_path).to(device)
         somberta_tokenizer = AutoTokenizer.from_pretrained(model_path)
         logger.info("✅ SomBERTa model loaded successfully!")
@@ -319,10 +319,27 @@ async def health_check():
     }
 
 if __name__ == "__main__":
+    import subprocess
     import uvicorn
+
+    # Kill process using port 8000 (Windows-specific)
+    try:
+        result = subprocess.check_output(
+            'netstat -ano | findstr :8000', shell=True
+        ).decode()
+        for line in result.strip().split('\n'):
+            parts = line.split()
+            if len(parts) >= 5:
+                pid = parts[-1]
+                subprocess.call(f'taskkill /PID {pid} /F', shell=True)
+                logger.info(f"💀 Killed process {pid} on port 8000")
+    except Exception as e:
+        logger.warning(f"Could not check/kill port 8000: {e}")
+
     uvicorn.run(
-        app, 
-        host="0.0.0.0", 
-        port=8001,  # Changed port to 8001
+        app,
+        host="0.0.0.0",
+        port=8000,
         log_level="info"
     )
+
